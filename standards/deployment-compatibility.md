@@ -1,0 +1,9 @@
+# Deployment and Virtualization Compatibility
+
+Mandatory for every product. Publish an English deployment compatibility matrix identifying platform, version, architecture, prerequisites, minimum/recommended sizing, installation method, limitations and validation evidence. Distinguish planned, tested, unsupported and unknown; never claim compatibility without tests.
+
+## Target environments
+Evaluate VMware ESXi/vSphere, Proxmox VE, KVM/QEMU, Hyper-V, OpenStack, bare metal, Nutanix AHV and VirtualBox (development). Primary Linux guest target Rocky Linux 9; evaluate supported Ubuntu LTS, Debian, RHEL, AlmaLinux, Raspberry Pi OS 64-bit and Windows WSL2 for development. Validate OCI images on AMD64 and ARM64 where dependencies permit. Docker Compose is the initial delivery target; evaluate Podman, Kubernetes, K3s, OpenShift and AWS/GCP/Azure as appropriate. Cloud support is optional, not mandatory for operation.
+
+## Delivery and validation
+Deliver prebuilt versioned OCI images including documentation, Compose manifests, optional Helm charts, configuration examples and automated deployment using Ansible/Terraform/OpenTofu where appropriate. Document host/runtime versions, CPU/RAM/storage/network/GPU requirements, persistent volumes, secrets, TLS, firewall ports, backup/restore, upgrade/rollback and HA. Test fresh installation, health checks, functionality, restart, persistence, upgrade, rollback and recovery. Record platform versions and measured resource usage. Prioritize Rocky Linux 9 guests on VMware and Proxmox for the initial lab; expand based on demand and evidence. No platform has been validated by this policy alone.
