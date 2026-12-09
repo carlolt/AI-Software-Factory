@@ -12,23 +12,42 @@ Use this workflow for features, fixes, tests and documentation across projects s
 2. Copy the example below. Replace the repository, goal and acceptance checks with your own.
 3. Review the returned pull request and test results. Approve the merge when you are satisfied with the changes.
 
-### Example task for OpenRCA
+### Example: your first task
+
+Open ChatGPT or Codex with access to your project and enter:
 
 ```text
-Repository: carlolt/OpenRCA
-Goal: Add a lab test for an OSA spectrum with a missing DWDM channel.
-
-Acceptance checks:
-- The synthetic spectrum contains the expected neighboring channels.
-- The missing channel falls below the detection threshold.
-- Run the existing optical lab tests and report the results.
-
-Deliverable: A draft GitHub pull request with a short summary,
-the test command and any checks that still need to run.
-Limits: Work on a branch. Leave merge and deployment for my approval.
+Repository: your-account/your-project
+Goal: Add a language selector to the application.
+Acceptance checks: English and Italian work; existing tests pass.
+Deliverable: Draft pull request, test results and updated user guide.
+Limits: Work on a branch; do not merge or deploy without approval.
 ```
 
-For a first task, pick one repository and a change small enough to verify with a single test command.
+Review the proposed changes and actual test results. Ask for corrections if needed. Approve the merge only when satisfied. If the coding environment cannot run tests or create a pull request, it must report that limitation.
+
+## How to use the Factory when implemented
+
+1. Install the Factory from its prebuilt OCI images (not yet available).
+2. Connect your GitHub or GitLab account with scoped permissions and configure an AI model and budget.
+3. Register a project or describe a new product in natural language.
+4. Review market research, requirements, architecture and proposed acceptance criteria.
+5. Approve the plan. Agents develop, test, scan and document the product in isolated workspaces.
+6. Review progress, costs, test evidence and pull requests; pause or cancel work when needed.
+7. Approve release. The authorized pipeline publishes tested container images and versioned user/developer documentation.
+
+The Factory is domain-independent. Networking, optical engineering and other specialist domains belong to managed projects, not the Factory core. No DWDM knowledge is required. ChatGPT control through MCP, automated agents and container delivery are target capabilities, not currently operational.
+
+## Human operator responsibilities
+
+Define goals, priorities, budget and permissions; approve critical decisions, merges and releases. No routine coding or terminal interaction should be required once the planned platform is operational. The operator can request status, reprioritize tasks, review evidence and stop agents.
+
+## Shared product standards
+
+- [Market and technical-economic feasibility](standards/market-and-feasibility.md)
+- [Deployment compatibility](standards/deployment-compatibility.md)
+- [Internationalization](standards/internationalization.md)
+
 
 ## What the planned platform will add
 
