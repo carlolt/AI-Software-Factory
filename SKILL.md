@@ -84,3 +84,8 @@ This is a portable instruction skill, not an installed plugin or executable runt
 ## Applied best practices
 
 See [BEST-PRACTICES.md](BEST-PRACTICES.md) for documented controls and mandatory release evidence. Apply these controls to the Factory itself and applicable managed projects; distinguish documented, implemented and verified controls. Do not claim compliance without evidence.
+
+
+## Mandatory security and documentation gates
+
+Load standards/security.md and standards/documentation.md before planning. Security Engineer and Technical Writer must participate throughout the lifecycle; QA verifies their outputs. Run `python3 scripts/check_docs.py` in the Factory checkout where execution is available. Missing mandatory evidence blocks release. Report actual results, never assume execution.
