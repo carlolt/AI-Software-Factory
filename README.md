@@ -220,3 +220,8 @@ License selection and employment/IP review precede publication. Founder: Carlo L
 ## Cross-project requirement
 
 Apply the [internationalization and localization standard](standards/internationalization.md) to all managed projects, including OpenRCA, OpenROA, Enterprise Second Brain, SME Second Brain, Home Second Brain, PiBrain and AI Software Factory. Audit hardcoded user-facing text, use semantic i18n keys, maintain English and Italian catalogs, and verify localization in CI. Project migrations go through reviewed pull requests and regression tests.
+
+
+## Applied best practices
+
+See [BEST-PRACTICES.md](BEST-PRACTICES.md) for documented controls and mandatory release evidence. Apply these controls to the Factory itself and applicable managed projects; distinguish documented, implemented and verified controls. Do not claim compliance without evidence.
