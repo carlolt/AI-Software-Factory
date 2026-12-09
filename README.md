@@ -8,6 +8,36 @@ Use this workflow for features, fixes, tests and documentation across projects s
 
 [End User Guide — step-by-step instructions from zero to your first software change](docs/end-user-guide.md). Includes prerequisites, copyable prompts, GitHub review, troubleshooting and planned agent creation.
 
+## How to Use AI Software Factory — Step-by-Step Guide
+
+**Available today:** manual workflow with a GitHub-connected coding assistant. The autonomous Factory platform is not yet implemented.
+
+1. Sign in to [GitHub](https://github.com).
+2. Open the repository you want to develop.
+3. Open ChatGPT or Codex with authorized access to that repository.
+4. Ask the assistant to read README.md and verify access.
+5. Describe your objective, requirements, budget and acceptance criteria.
+6. Ask for a development plan and required specialist roles.
+7. Approve the plan and authorize implementation on a separate branch.
+8. Request actual tests, security checks, documentation and a draft pull request.
+9. Open **Pull requests** in GitHub and inspect **Files changed** and **Checks**.
+10. Request corrections or approve the merge subject to repository rules. Verify the resulting files and record test evidence.
+
+Copyable example:
+
+```text
+Repository: carlolt/PiBrain
+Goal: Add automatic hardware discovery.
+First propose requirements, architecture, agent roles and tests.
+Wait for approval. Then implement on a separate branch,
+run available tests and create a draft pull request.
+Do not merge or deploy without approval.
+```
+
+**Agent creation:** dynamic provisioning is planned. Today, use separate authorized sessions or sequential specialist prompts; do not assume independent agents are running.
+
+For detailed prerequisites, troubleshooting, permissions and future agent setup, read the [complete End User Guide](docs/end-user-guide.md).
+
 ## Try it now
 
 **Status:** This repository contains the design and working guidelines. The workflow below runs manually in ChatGPT or Codex with access to the target repository. The Factory service, agent orchestration and dashboard are planned.
