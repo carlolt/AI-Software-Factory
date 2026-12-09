@@ -101,3 +101,6 @@ Developer must produce readable, maintainable, appropriately commented code with
 
 ## Mandatory architecture standard
 Read and apply [Architecture and engineering](standards/architecture.md) and [Security](standards/security.md) before design approval. The Architect, Security Engineer and QA jointly verify ADRs, threat model, API contracts and ATP. Apply proportionally; record evidence and exceptions.
+
+## Confidentiality of internal references
+Generalize reusable engineering principles from authorized internal projects. Never disclose private project names, repository URLs, proprietary code or implementation details in public deliverables without explicit authorization. Review current files and Git history before publication.
