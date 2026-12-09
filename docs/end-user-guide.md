@@ -1,0 +1,39 @@
+# End User Guide — From zero to your first software change
+
+## What works today
+The Factory is currently a documented manual workflow using a coding assistant and GitHub. No Factory container, dashboard, MCP gateway or autonomous agent provisioning is available yet. No terminal is required for the browser-based workflow if the coding assistant supports repository edits, tests and pull requests.
+
+## Prerequisites
+A browser, GitHub account, target repository with permission to propose changes, and a coding assistant with authorized GitHub access. A coding execution environment is required for actual tests. Check subscription/API costs and set a spending limit before starting. Never paste passwords or tokens into prompts.
+
+## Step by step — first task
+1. Open https://github.com and sign in. Open your target repository, e.g. https://github.com/carlolt/PiBrain (private; requires access). Verify you can see README.md.
+2. Open your coding assistant (ChatGPT or Codex, depending on available capabilities). Connect GitHub using its account authorization flow if not already connected. Select only the required repository. Confirm read access by asking it to read README.md. Confirm write and execution capabilities separately.
+3. Copy the following prompt into the coding session:
+```text
+Repository: carlolt/PiBrain
+Goal: Add a reproducible hardware discovery script for Raspberry Pi.
+First inspect the repository and propose requirements, files, tests and risks.
+Acceptance: report model, architecture and RAM; handle missing hardware fields;
+include a beginner-friendly English and Italian guide and automated tests.
+Use an isolated branch. Do not merge, deploy, spend money or change hardware.
+Wait for my approval before implementation.
+```
+4. Review the proposed plan. Ask for clarification if needed. Reply: "Approve the plan. Implement on a separate branch, run available tests, and create a draft pull request."
+5. Ask the assistant to separate implementation, QA, security and documentation responsibilities. If it cannot launch independent agents, use sequential role-specific tasks and explicitly label them as simulated roles, not autonomous agents.
+6. Ask for the branch name, pull request URL, changed files, actual test commands and results, remaining risks and estimated costs. If execution is unavailable, mark tests NOT RUN and arrange an authorized test environment.
+7. Open the target repository on GitHub, select Pull requests, then the returned PR. Read Conversation, Files changed and Checks. Ask the assistant to explain changes in plain language. Green checks only establish the checks that actually ran.
+8. If changes are needed, comment on the PR or ask the assistant to revise the same branch and rerun checks. Do not merge failed or unverified mandatory checks.
+9. When satisfied, mark a draft ready for review, obtain required independent approvals, and merge only if authorized and repository rules permit. A PR author cannot approve their own PR. Do not bypass branch protection. Deployment is a separate approval.
+10. Verify the files on the default branch and record the PR, commit, test evidence and next task. If a change causes a problem, request a reviewed revert PR.
+
+Official GitHub help: https://docs.github.com/en/pull-requests/get-started/pull-request-quickstart and https://docs.github.com/en/pull-requests/get-started/reviewing-pull-requests-quickstart.
+
+## Creating specialist agents — planned platform
+The following is a target workflow, not an available UI or executable command. Open the future dashboard, register a project, choose model and budget, request a specialist agent, review its role, tools, allowed repositories, sandbox, timeout, spending limit and acceptance tests. Approve creation only after validation. The orchestrator registers the versioned agent, assigns a task and records results. Revoke permissions and stop the agent when no longer needed. Until implemented, use separate authorized coding sessions with explicit role prompts; do not claim independent agent execution unless verified.
+
+## Future installation
+OCI images, supported hardware sizing, installation commands, provider setup, screenshots, dashboard navigation, troubleshooting and uninstall instructions must be published and tested before the platform is called usable. No fabricated commands or screenshots. Provide English and Italian versions and accessible, copyable instructions. 
+
+## Troubleshooting
+Repository missing: check account and scoped authorization. Read-only: request appropriate permission or use a fork if allowed. No PR: ask for the branch and create a PR through GitHub if authorized. No tests: use an execution-capable environment; never invent results. Cost unknown: stop and check provider billing. Unexpected changes: stop work and inspect the diff before approving anything.
