@@ -6,7 +6,7 @@ description: Develop software from requirements using the Factory's agent roles,
 # AI Software Factory skill
 
 ## Inputs
-Target repository URL, desired outcome, acceptance criteria, authorized budget and permissions. Ask for missing essential inputs.
+Target repository URL, desired outcome, preferred programming language and version, acceptance criteria, authorized budget and permissions. If no language is specified, the Architect proposes one with rationale and obtains approval; respect existing project constraints. Ask for missing essential inputs.
 
 ## Instructions
 1. Read the Factory README and the following required references from this repository at the same revision: docs/agent-setup.md, standards/market-and-feasibility.md, standards/deployment-compatibility.md, standards/internationalization.md. Read docs/end-user-guide.md for operator guidance. Report inaccessible references and stop if mandatory guidance is missing.
@@ -61,6 +61,8 @@ https://github.com/carlolt/AI-Software-Factory/blob/main/SKILL.md
 Destination repository (where the product code belongs):
 https://github.com/carlolt/PiBrain
 
+Programming language: Python 3 (application), Ansible YAML (configuration automation), Terraform HCL (virtual infrastructure, where applicable).
+Documentation languages: English and Italian.
 Goal: Build an automated hardware discovery and AI installation workflow.
 
 Read the Factory skill and its required references.
