@@ -98,3 +98,6 @@ Load standards/security.md and standards/documentation.md before planning. Secur
 
 ## Code quality gate
 Developer must produce readable, maintainable, appropriately commented code with public API docstrings and meaningful explanations of complex logic. Technical Writer and Code Reviewer verify documentation against implementation; QA validates examples. Follow standards/documentation.md. Block release on missing mandatory documentation or misleading comments.
+
+## Mandatory architecture standard
+Read and apply [Architecture and engineering](standards/architecture.md) and [Security](standards/security.md) before design approval. The Architect, Security Engineer and QA jointly verify ADRs, threat model, API contracts and ATP. Apply proportionally; record evidence and exceptions.
