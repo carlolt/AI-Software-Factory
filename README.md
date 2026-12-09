@@ -4,6 +4,10 @@ AI Software Factory defines how to turn **a software request into a GitHub pull 
 
 Use this workflow for features, fixes, tests and documentation across projects such as OpenRCA and Enterprise Second Brain. The planned platform will also coordinate specialist agents and track cost, permissions and approvals across repositories.
 
+## Start here
+
+[End User Guide — step-by-step instructions from zero to your first software change](docs/end-user-guide.md). Includes prerequisites, copyable prompts, GitHub review, troubleshooting and planned agent creation.
+
 ## Try it now
 
 **Status:** This repository contains the design and working guidelines. The workflow below runs manually in ChatGPT or Codex with access to the target repository. The Factory service, agent orchestration and dashboard are planned.
