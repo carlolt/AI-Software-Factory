@@ -21,3 +21,6 @@ Product/Architecture, Developer, QA/Security, Documentation. Each task has accep
 
 ## Status
 Design only. No agents deployed, no tests executed, no license selected. Review employment/IP obligations before publication. Founder: Carlo Lattanzi.
+
+## Mandatory cross-project requirement: internationalization
+All existing and future projects managed by AI Software Factory must comply with [Internationalization and Localization](standards/internationalization.md). Agents must audit existing code, migrate hardcoded user-facing messages in any language to semantic i18n keys, maintain English and Italian catalogs, and enforce localization checks in CI before release. Apply to OpenRCA, OpenROA, Enterprise Second Brain, SME Second Brain, Home Second Brain, PiBrain, AI Software Factory itself and all future products. Migration requires reviewed pull requests and regression tests; no project migration is implied by this policy update.
