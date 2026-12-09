@@ -11,6 +11,8 @@ https://github.com/carlolt/AI-Software-Factory/blob/main/SKILL.md
 Destination repository (where the product code belongs):
 https://github.com/carlolt/PiBrain
 
+Programming language: Python 3 (application), Ansible YAML (configuration automation), Terraform HCL (virtual infrastructure, where applicable).
+Documentation languages: English and Italian.
 Goal: Build an automated hardware discovery and AI installation workflow.
 
 Read the Factory skill and its required references.
@@ -38,6 +40,7 @@ Copy this prompt into an authorized coding assistant:
 Read https://github.com/carlolt/AI-Software-Factory/blob/main/SKILL.md
 and its required references. Apply the skill to:
 Target repository: [your repository URL]
+Programming language: [preferred language and version]
 Goal: [describe what you want to build]
 Propose a plan, then generate code after my approval.
 ```
