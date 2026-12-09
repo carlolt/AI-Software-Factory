@@ -1,5 +1,19 @@
 # End User Guide — From zero to your first software change
 
+## Quick start — use the Factory skill
+
+Copy this prompt into an authorized coding assistant:
+
+```text
+Read https://github.com/carlolt/AI-Software-Factory/blob/main/SKILL.md
+and its required references. Apply the skill to:
+Target repository: [your repository URL]
+Goal: [describe what you want to build]
+Propose a plan, then generate code after my approval.
+```
+
+The skill defines agent selection, development, tests, security and documentation. No automatic agent runtime is required for the manual fallback.
+
 ## What works today
 The Factory is currently a documented manual workflow using a coding assistant and GitHub. No Factory container, dashboard, MCP gateway or autonomous agent provisioning is available yet. No terminal is required for the browser-based workflow if the coding assistant supports repository edits, tests and pull requests.
 
