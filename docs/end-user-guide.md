@@ -40,6 +40,10 @@ Do not modify any repository until I approve the plan.
 
 The current workflow is manual. Reading this repository does not install a runtime or automatically create agents. Independent agents, execution and pull requests depend on the chosen assistant's actual capabilities.
 
+## Mandatory agent setup
+
+Before implementation, consult the [Agent Setup Guide](agent-setup.md) for the 13 role definitions, copyable prompts, permissions, deliverables and execution order. Configure the Orchestrator, Product Manager, Architect, Developer, QA, Security, independent Reviewer and Technical Writer for the applicable workflow; activate Market Intelligence, DevOps, FinOps and Technology Intelligence as needed. Agent Factory is the planned dynamic provisioning role. Verify actual runtime capabilities before claiming agents are created.
+
 ## Step by step — first task
 1. Complete Step 0 above. Open https://github.com and sign in. Open your target repository, e.g. https://github.com/carlolt/PiBrain (private; requires access). Verify you can see README.md.
 2. Open your coding assistant (ChatGPT or Codex, depending on available capabilities). Connect GitHub using its account authorization flow if not already connected. Select only the required repository. Confirm read access by asking it to read README.md. Confirm write and execution capabilities separately.
