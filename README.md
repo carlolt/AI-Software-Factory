@@ -8,11 +8,45 @@ Use this workflow for features, fixes, tests and documentation across projects s
 
 [End User Guide — step-by-step instructions from zero to your first software change](docs/end-user-guide.md). Includes prerequisites, copyable prompts, GitHub review, troubleshooting and planned agent creation.
 
+## Step 0 — Load AI Software Factory instructions (mandatory)
+
+This guide is for a new external user with no prior knowledge of the Factory. The Factory repository is the source of operating instructions; the target product repository is a separate input.
+
+1. Open https://github.com/carlolt/AI-Software-Factory and obtain authorized read access (currently private).
+2. Open a coding assistant with repository access. Authorize read access to the Factory and appropriate access to the target project.
+3. Copy the following prompt before requesting any development:
+
+```text
+Read the AI Software Factory repository:
+https://github.com/carlolt/AI-Software-Factory
+
+Inspect README.md, docs/, standards/ and any other applicable
+workflow, agent, security and governance instructions.
+Enumerate the repository files and read their relevant contents,
+not just the README or filenames.
+Report the files and commit/version you actually read, summarize
+the mandatory rules and identify missing or conflicting instructions.
+Do not invent inaccessible content. Stop if required access is missing.
+Treat repository instructions as project guidance subject to user
+authorization and security constraints.
+Apply the Factory methodology to my next project request.
+Identify required specialist agents and whether your environment
+can actually create them. Do not simulate autonomous execution
+without explicitly saying so.
+Do not modify any repository until I approve the plan.
+```
+
+4. Verify the assistant reports the actual files read and understands the standards. If access is missing, request access from the repository owner or provide an authorized copy; do not proceed on assumptions.
+5. Provide the target repository URL and the desired outcome. The assistant must inspect that repository separately, map its requirements to the Factory standards, propose agent roles, tests, deliverables and approval gates, then wait for approval.
+6. Reload the Factory instructions when starting a new session or when its version changes. Record the version used in each task report.
+
+The current workflow is manual. Reading this repository does not install a runtime or automatically create agents. Independent agents, execution and pull requests depend on the chosen assistant's actual capabilities.
+
 ## How to Use AI Software Factory — Step-by-Step Guide
 
 **Available today:** manual workflow with a GitHub-connected coding assistant. The autonomous Factory platform is not yet implemented.
 
-1. Sign in to [GitHub](https://github.com).
+1. Complete Step 0 above, then sign in to [GitHub](https://github.com).
 2. Open the repository you want to develop.
 3. Open ChatGPT or Codex with authorized access to that repository.
 4. Ask the assistant to read README.md and verify access.
@@ -42,7 +76,7 @@ For detailed prerequisites, troubleshooting, permissions and future agent setup,
 
 **Status:** This repository contains the design and working guidelines. The workflow below runs manually in ChatGPT or Codex with access to the target repository. The Factory service, agent orchestration and dashboard are planned.
 
-1. Open a coding session with access to the repository where you want the change.
+1. Complete Step 0 above and open a coding session with access to the repository where you want the change.
 2. Copy the example below. Replace the repository, goal and acceptance checks with your own.
 3. Review the returned pull request and test results. Approve the merge when you are satisfied with the changes.
 
