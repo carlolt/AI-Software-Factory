@@ -79,3 +79,8 @@ Read this SKILL.md and its required references, then apply them to the target re
 
 ## Compatibility
 This is a portable instruction skill, not an installed plugin or executable runtime. Automatic discovery depends on the host. Explicitly load it by URL if discovery is unavailable. The repository is private and requires authorization.
+
+
+## Applied best practices
+
+See [BEST-PRACTICES.md](BEST-PRACTICES.md) for documented controls and mandatory release evidence. Apply these controls to the Factory itself and applicable managed projects; distinguish documented, implemented and verified controls. Do not claim compliance without evidence.
