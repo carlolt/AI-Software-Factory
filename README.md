@@ -238,3 +238,6 @@ Apply the [internationalization and localization standard](standards/internation
 ## Applied best practices
 
 See [BEST-PRACTICES.md](BEST-PRACTICES.md) for documented controls and mandatory release evidence. Apply these controls to the Factory itself and applicable managed projects; distinguish documented, implemented and verified controls. Do not claim compliance without evidence.
+
+## Mandatory architecture standard
+Read and apply [Architecture and engineering](standards/architecture.md) and [Security](standards/security.md) before design approval. The Architect, Security Engineer and QA jointly verify ADRs, threat model, API contracts and ATP. Apply proportionally; record evidence and exceptions.
