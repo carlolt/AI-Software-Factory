@@ -1,4 +1,6 @@
-# End User Guide — From zero to your first software change
+# AI Software Factory — From Idea to Production
+
+Universal User Guide for AI-Driven Software Development
 
 ## Use with any LLM
 
@@ -17,6 +19,10 @@ Propose a plan, then generate code after my approval.
 ```
 
 The skill defines agent selection, development, tests, security and documentation. No automatic agent runtime is required for the manual fallback.
+
+## Supported project lifecycle
+
+Use the Factory to create a complete new product from an idea or evolve an existing repository: market analysis, requirements, architecture, implementation, testing, security, documentation, release, deployment and maintenance, subject to human approval and actual tool capabilities. For a new product, provide a goal and an authorized empty repository or request a proposed repository structure. The first-change example below is only a tutorial, not a scope limitation.
 
 ## What works today
 The Factory is currently a documented manual workflow using a coding assistant and GitHub. No Factory container, dashboard, MCP gateway or autonomous agent provisioning is available yet. No terminal is required for the browser-based workflow if the coding assistant supports repository edits, tests and pull requests.
