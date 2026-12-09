@@ -1,5 +1,9 @@
 # AI Software Factory — From Idea to Production Challenge
 
+## Introduction — Senior Engineering by Design
+
+AI Software Factory is designed to reproduce the engineering discipline of a team of senior software developers and specialist engineers, coordinated by AI. Its goal is to transform an idea into secure, scalable, maintainable, tested and well-documented software, not merely generate code. Senior developer agents evaluate reuse, architecture, trade-offs, performance and long-term maintenance, collaborating with architecture, QA, security, DevOps and documentation specialists under human oversight. Senior-level quality is a measurable objective, not a guarantee of professional competence.
+
 ## Vision — Senior Engineering by Design
 
 AI Software Factory aims to reproduce the engineering discipline of a senior software development team, rather than merely generate code. Developer agents operate under a Senior Software Engineer role profile: inspect existing code, evaluate reuse and trade-offs, justify architectural decisions, implement maintainable and secure code, document non-obvious logic, and provide reproducible tests. Senior specialists collaborate across architecture, QA, security, DevOps and documentation. Challenge unnecessary complexity, assess performance, scalability, cost and long-term maintenance, and escalate uncertainty to the human operator. Independent review and evidence-based release gates are mandatory. Senior-level quality is an objective to be measured through benchmarks and human review, not a claim of professional experience or guaranteed competence.
