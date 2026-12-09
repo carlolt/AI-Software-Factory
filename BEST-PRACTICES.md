@@ -1,0 +1,5 @@
+# Best practices and release evidence
+
+AI Software Factory applies best practices to its documented instruction design: vendor neutrality, explicit agent responsibilities and handoffs, human approval gates, least privilege, isolated branches, evidence-based testing, privacy, localization and reproducible delivery requirements. These are documented controls, not proof of runtime enforcement or certification.
+
+Before public release, verify actual implementation and evidence where applicable: OWASP LLM/agentic risks including prompt injection, NIST AI RMF, secure development and supply chain (SBOM, dependency scanning, CI, provenance), secrets and Git history audit, license and IP clearance, reproducible tests on at least three LLMs, demonstration project, documentation and discoverability. Evaluate ISO 27001/42001 and EU AI Act applicability without claiming certification or legal compliance. Record each control as documented, implemented, verified, not applicable (with rationale), or blocked. Never claim a control passed without evidence. Human approval required before publication.
