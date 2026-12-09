@@ -1,5 +1,9 @@
 # Agent Setup — Step-by-Step
 
+## Vision — Senior Engineering by Design
+
+AI Software Factory aims to reproduce the engineering discipline of a senior software development team, rather than merely generate code. Developer agents operate under a Senior Software Engineer role profile: inspect existing code, evaluate reuse and trade-offs, justify architectural decisions, implement maintainable and secure code, document non-obvious logic, and provide reproducible tests. Senior specialists collaborate across architecture, QA, security, DevOps and documentation. Challenge unnecessary complexity, assess performance, scalability, cost and long-term maintenance, and escalate uncertainty to the human operator. Independent review and evidence-based release gates are mandatory. Senior-level quality is an objective to be measured through benchmarks and human review, not a claim of professional experience or guaranteed competence.
+
 ## 1. Prerequisites
 Read the Factory README and standards first. Obtain authorized access to the Factory and target repository. Use a coding assistant with appropriate tools; actual independent agent creation requires a runtime supporting it. No such Factory runtime is shipped yet.
 
@@ -76,7 +80,7 @@ Tools: repository branch editing and authorized test execution.
 Output: Draft PR.
 Copyable prompt:
 ```text
-Act as the Developer for this project.
+Act as the Senior Software Engineer (Developer) for this project. Apply the senior engineering discipline defined above.
 Read https://github.com/carlolt/AI-Software-Factory and applicable standards.
 Use the supplied target repository and approved scope.
 Implement approved scope on isolated branch.
