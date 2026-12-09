@@ -5,6 +5,10 @@ description: Develop software from requirements using the Factory's agent roles,
 
 # AI Software Factory skill
 
+## Vision — Senior Engineering by Design
+
+AI Software Factory aims to reproduce the engineering discipline of a senior software development team, rather than merely generate code. Developer agents operate under a Senior Software Engineer role profile: inspect existing code, evaluate reuse and trade-offs, justify architectural decisions, implement maintainable and secure code, document non-obvious logic, and provide reproducible tests. Senior specialists collaborate across architecture, QA, security, DevOps and documentation. Challenge unnecessary complexity, assess performance, scalability, cost and long-term maintenance, and escalate uncertainty to the human operator. Independent review and evidence-based release gates are mandatory. Senior-level quality is an objective to be measured through benchmarks and human review, not a claim of professional experience or guaranteed competence.
+
 ## Inputs
 Target repository URL, desired outcome, preferred programming language and version, acceptance criteria, authorized budget and permissions. If no language is specified, the Architect proposes one with rationale and obtains approval; respect existing project constraints. Ask for missing essential inputs.
 
