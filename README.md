@@ -24,7 +24,7 @@ Use this workflow for features, fixes, tests and documentation across projects s
 
 ## Start here
 
-[End User Guide — step-by-step instructions from zero to your first software change](docs/end-user-guide.md). Includes prerequisites, copyable prompts, GitHub review, troubleshooting and planned agent creation.
+[End User Guide — From Idea to Production](docs/end-user-guide.md). Includes prerequisites, copyable prompts, GitHub review, troubleshooting and planned agent creation.
 
 ## Step 0 — Load AI Software Factory instructions (mandatory)
 
