@@ -1,5 +1,9 @@
 # End User Guide — From zero to your first software change
 
+## Use with any LLM
+
+[Universal LLM guide](universal-llm-guide.md) — URL, upload, copy/paste and native skill modes. [Standalone prompt](../UNIVERSAL-PROMPT.md) includes all instructions for assistants without browsing. No vendor-specific runtime is required for chat-only use.
+
 ## Quick start — use the Factory skill
 
 Copy this prompt into an authorized coding assistant:
