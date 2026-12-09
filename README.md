@@ -1,5 +1,19 @@
 # AI Software Factory
 
+## Quick start — use the Factory skill
+
+Copy this prompt into an authorized coding assistant:
+
+```text
+Read https://github.com/carlolt/AI-Software-Factory/blob/main/SKILL.md
+and its required references. Apply the skill to:
+Target repository: [your repository URL]
+Goal: [describe what you want to build]
+Propose a plan, then generate code after my approval.
+```
+
+The skill defines agent selection, development, tests, security and documentation. No automatic agent runtime is required for the manual fallback.
+
 AI Software Factory defines how to turn **a software request into a GitHub pull request you can review**. You give a coding assistant a repository, a goal and the checks that must pass. It works on a branch and reports the changes, test results and open issues. You decide whether to merge.
 
 Use this workflow for features, fixes, tests and documentation across projects such as OpenRCA and Enterprise Second Brain. The planned platform will also coordinate specialist agents and track cost, permissions and approvals across repositories.
