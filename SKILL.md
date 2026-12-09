@@ -50,6 +50,30 @@ Use structured handoffs through the orchestrator and authorized shared artifacts
 6. Orchestrator consolidates evidence, unresolved risks and costs. Human approves merge, release and deployment separately. Stop on exhausted budget, missing permissions, repeated failures beyond approved retry limits or unresolved conflicts. Ask human for a decision.
 7. Record task DAG, agent/session identifiers if real, artifacts, revisions, handoffs, approvals, actual test results and final status. Do not claim independent agents or concurrent execution unless supported. In a single-agent environment execute the same DAG sequentially and explicitly report role simulation; independent review remains unverified unless separately performed.
 
+## Complete example — source and destination repositories
+
+Copy this prompt into your preferred LLM:
+
+```text
+Factory instructions (source):
+https://github.com/carlolt/AI-Software-Factory/blob/main/SKILL.md
+
+Destination repository (where the product code belongs):
+https://github.com/carlolt/PiBrain
+
+Goal: Build an automated hardware discovery and AI installation workflow.
+
+Read the Factory skill and its required references.
+Inspect the destination repository and orchestrate the required agents.
+Propose the architecture, implementation plan and acceptance tests.
+After my approval, generate code, tests and documentation on a
+separate branch of the destination repository and prepare a draft PR.
+Do not modify the Factory repository, merge or deploy without approval.
+If you lack repository access, return files and patches for manual use.
+```
+
+For your own project, replace the destination URL and goal. For a new product, use an authorized empty repository or request a proposed repository structure before creation. PiBrain is a private example and requires permission. The Factory repository is read-only for ordinary product development.
+
 ## Invocation
 Read this SKILL.md and its required references, then apply them to the target repository and goal I provide. Generate the code after I approve the plan.
 
