@@ -38,6 +38,37 @@ Review the proposed changes and actual test results. Ask for corrections if need
 
 The Factory is domain-independent. Networking, optical engineering and other specialist domains belong to managed projects, not the Factory core. No DWDM knowledge is required. ChatGPT control through MCP, automated agents and container delivery are target capabilities, not currently operational.
 
+## AI Agents — Roles and Responsibilities
+
+The Factory creates or activates configurable specialist agent instances according to the project, approved workflow, permissions and budget. Agents are software workers using configurable LLMs and tools, not separately trained models.
+
+| Agent | Responsibility | Deliverable |
+| --- | --- | --- |
+| Orchestrator / Project Manager | Plan tasks, coordinate dependencies, monitor budget and progress | Task plan and status |
+| Market Intelligence | Compare enterprise, open-source and free competitors, prices and customer feedback | Market and feature matrices |
+| Product Manager / Innovation | Translate customer needs into differentiated requirements | PRD and acceptance criteria |
+| Architect | Evaluate reusable components, design APIs and architecture | C4, HLD, LLD and ADRs |
+| Developer | Implement approved frontend, backend and integration tasks | Draft pull request |
+| QA Engineer | Run functional, regression, performance and scalability tests | Reproducible test reports |
+| Security & Compliance | Check vulnerabilities, licenses, privacy, GDPR-related controls and access policies | Security findings and release gate |
+| Code Reviewer | Independently review changes and test evidence | Review findings |
+| DevOps / Release Engineer | Build and scan OCI images, generate deployment manifests and prepare releases | Tested container images and deployment package |
+| Technical Writer | Generate and validate English and localized user, administrator and developer documentation | Versioned documentation and documentation container |
+| FinOps / Capacity Engineer | Estimate CAPEX, OPEX, TCO, sizing and resource efficiency | Cost and capacity reports |
+| Technology & Standards Intelligence | Evaluate emerging technologies and standards | Evidence-based improvement proposals |
+
+### When agents are activated
+
+Start with Product/Architecture, Developer, QA/Security and Documentation roles coordinated by the orchestrator. Activate additional specialist roles only when required. Roles may share an implementation or model, but independent review must remain distinct from the original implementation task. The operator can inspect assignments, evidence, status and costs; change priorities; pause or cancel work; and approve or reject critical decisions. Agents receive scoped credentials, isolated workspaces, time and spending limits. They cannot bypass approval gates, publish releases or deploy to production without authorization.
+
+### Example workflow
+
+A user requests a new application. Market Intelligence and Product Management assess the opportunity; Architecture proposes reusable components; the human approves scope and design; Development implements; QA, Security and Review verify; Technical Writing prepares documentation; DevOps builds OCI images; the human approves publication. Failed mandatory checks block release.
+
+### Implementation status
+
+These are planned roles, not currently running agents. The initial implementation will validate a minimal workflow before enabling additional roles. ChatGPT control and automatic agent provisioning remain subject to integration and acceptance testing.
+
 ## Human operator responsibilities
 
 Define goals, priorities, budget and permissions; approve critical decisions, merges and releases. No routine coding or terminal interaction should be required once the planned platform is operational. The operator can request status, reprioritize tasks, review evidence and stop agents.
