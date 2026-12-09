@@ -1,4 +1,4 @@
-# AI Software Factory
+# AI Software Factory — From Idea to Production Challenge
 
 ## Complete example — source and destination repositories
 
