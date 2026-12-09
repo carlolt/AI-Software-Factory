@@ -42,6 +42,10 @@ Do not modify any repository until I approve the plan.
 
 The current workflow is manual. Reading this repository does not install a runtime or automatically create agents. Independent agents, execution and pull requests depend on the chosen assistant's actual capabilities.
 
+## Mandatory agent setup
+
+Before implementation, consult the [Agent Setup Guide](docs/agent-setup.md) for the 13 role definitions, copyable prompts, permissions, deliverables and execution order. Configure the Orchestrator, Product Manager, Architect, Developer, QA, Security, independent Reviewer and Technical Writer for the applicable workflow; activate Market Intelligence, DevOps, FinOps and Technology Intelligence as needed. Agent Factory is the planned dynamic provisioning role. Verify actual runtime capabilities before claiming agents are created.
+
 ## How to Use AI Software Factory — Step-by-Step Guide
 
 **Available today:** manual workflow with a GitHub-connected coding assistant. The autonomous Factory platform is not yet implemented.
