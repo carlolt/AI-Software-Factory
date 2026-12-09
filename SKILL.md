@@ -89,3 +89,6 @@ See [BEST-PRACTICES.md](BEST-PRACTICES.md) for documented controls and mandatory
 ## Mandatory security and documentation gates
 
 Load standards/security.md and standards/documentation.md before planning. Security Engineer and Technical Writer must participate throughout the lifecycle; QA verifies their outputs. Run `python3 scripts/check_docs.py` in the Factory checkout where execution is available. Missing mandatory evidence blocks release. Report actual results, never assume execution.
+
+## Code quality gate
+Developer must produce readable, maintainable, appropriately commented code with public API docstrings and meaningful explanations of complex logic. Technical Writer and Code Reviewer verify documentation against implementation; QA validates examples. Follow standards/documentation.md. Block release on missing mandatory documentation or misleading comments.
