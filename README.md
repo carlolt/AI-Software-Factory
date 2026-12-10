@@ -1,5 +1,15 @@
 # AI Software Factory — From Idea to Production Challenge
 
+## Quick start — even from a photo
+
+Copy these three lines or photograph them with your phone and upload the photo to an image-capable AI assistant. Authorized access to the linked skill and references is still required; if unavailable, request the files. The full instructions remain in the skill.
+
+```text
+Read and apply all instructions in:
+https://github.com/carlolt/AI-Software-Factory/blob/main/SKILL.md
+Guide me through defining my project and wait for my approval before proceeding.
+```
+
 **Language / Lingua:** [English user guide](docs/end-user-guide.md) | [Istruzioni in italiano](docs/end-user-guide.it.md)
 
 AI Software Factory aims to reproduce the engineering discipline of a team of Senior Software Developers and specialist engineers. Its purpose is to transform ideas into secure, maintainable, scalable, tested and well-documented software through coordinated AI agents, independent review and human oversight. Senior-level quality is a measurable objective, not a guarantee of professional expertise.
