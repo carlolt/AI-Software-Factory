@@ -163,3 +163,8 @@ Read [OPTIONS.md](OPTIONS.md) before planning; collect and confirm options, reco
 
 
 **[Automation catalog and dashboard](AUTOMATIONS.md)** — operator-selected automation templates, configurable defaults, approval gates and mandatory GUI/API visibility of execution results for applicable products.
+
+
+## Mandatory Python module docstrings
+
+Every Python source file, including scripts, tests and package initializers, must begin with a concise, accurate English module docstring describing its purpose and principal responsibilities, before imports (after any required shebang or encoding declaration). Follow PEP 257. Explain inputs, outputs or side effects when non-obvious. Keep docstrings synchronized with actual behavior. Developer and Code Reviewer must verify this requirement; QA must check it using existing lint tooling (evaluate Ruff D100/D104 and an AST-based check for all files before writing custom tooling). Missing or misleading module descriptions block acceptance. Apply to new and modified files and plan remediation of existing files.
