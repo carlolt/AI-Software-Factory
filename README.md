@@ -22,6 +22,7 @@ By applying the Agentic AI Software Factory methodology, your LLM is instructed 
 - **Cost Optimization:** evaluate CAPEX, OPEX and hardware requirements.
 - **Internationalization:** implement multilingual support.
 - **Documentation:** generate user, administrator and developer guides.
+- **User Documentation by Design:** every applicable product must ship a complete, versioned user manual in browser-readable HTML and downloadable PDF, generated from a single maintained documentation source. Deliver the web documentation as a prebuilt OCI image including the PDF. Provide English and Italian initially, accessible navigation, search where supported, installation, configuration, everyday workflows, examples, troubleshooting and actual screenshots where useful. Keep manuals synchronized with the release; QA must validate documented workflows, links, PDF rendering and version consistency. Missing mandatory manuals or failed documentation checks block release. Evaluate reusable documentation generators such as MkDocs before developing custom tooling.
 - **Container Delivery:** build, test and prepare Docker images for distribution.
 - **Human Governance:** maintain human supervision and approval.
 
