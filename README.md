@@ -1,5 +1,7 @@
 # AI Software Factory — Agentic AI for Software Engineering
 
+**[Configuration options and default values](OPTIONS.md)** — review and confirm applicable project options during intake.
+
 ## What AI Software Factory does for your project
 
 By applying the Agentic AI Software Factory methodology, your LLM is instructed to:
