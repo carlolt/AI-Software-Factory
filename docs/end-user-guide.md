@@ -1,5 +1,15 @@
 # AI Software Factory — From Idea to Production Challenge
 
+## Quick start — even from a photo
+
+Copy these three lines or photograph them with your phone and upload the photo to an image-capable AI assistant. Authorized access to the linked skill and references is still required; if unavailable, request the files. The full instructions remain in the skill.
+
+```text
+Read and apply all instructions in:
+https://github.com/carlolt/AI-Software-Factory/blob/main/SKILL.md
+Guide me through defining my project and wait for my approval before proceeding.
+```
+
 ## Vision — Senior Engineering by Design
 
 AI Software Factory aims to reproduce the engineering discipline of a senior software development team, rather than merely generate code. Developer agents operate under a Senior Software Engineer role profile: inspect existing code, evaluate reuse and trade-offs, justify architectural decisions, implement maintainable and secure code, document non-obvious logic, and provide reproducible tests. Senior specialists collaborate across architecture, QA, security, DevOps and documentation. Challenge unnecessary complexity, assess performance, scalability, cost and long-term maintenance, and escalate uncertainty to the human operator. Independent review and evidence-based release gates are mandatory. Senior-level quality is an objective to be measured through benchmarks and human review, not a claim of professional experience or guaranteed competence.
