@@ -148,3 +148,6 @@ At project intake, ask the operator: **Which additional language would you like 
 ## Mandatory operational engineering standards
 
 **DevOps, SecOps, DevSecOps & SRE by Design:** apply mandatory [DevOps](standards/devops.md), [SecOps](standards/secops.md), [DevSecOps](standards/devsecops.md) and [SRE](standards/sre.md) standards before planning and throughout implementation, validation and release. Require CI/CD, IaC, GitOps, secure supply chain, continuous vulnerability management, incident response, SLI/SLO/SLA where applicable, resilience, capacity planning and tested disaster recovery. Record applicability, actual evidence and approved exceptions; missing mandatory evidence blocks release. Human approval is required for deployment.
+
+
+**High Availability and advanced resilience — optional, enabled by default:** expose separate external configuration switches for HA and advanced resilience. Default to enabled for applicable services; validate prerequisites and report insufficient infrastructure rather than silently claiming HA. Allow explicit opt-out for single-node or budget-constrained deployments, document availability impact and require operator acknowledgement. Keep basic health checks, data integrity, security and recovery requirements mandatory. Test both supported modes and document resource requirements.
