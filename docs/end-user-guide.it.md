@@ -46,7 +46,7 @@ https://github.com/carlolt/AI-Software-Factory/blob/main/SKILL.md
 Repository destinazione:
 https://github.com/carlolt/PiBrain
 Linguaggi: Python 3, Ansible YAML, Terraform HCL dove applicabile.
-Documentazione: inglese e italiano.
+Documentazione: inglese e [lingua aggiuntiva scelta dall'utente].
 Obiettivo: automatizzare il rilevamento hardware e l'installazione AI.
 Leggi la skill e i riferimenti obbligatori.
 Ispeziona il repository destinazione e coordina i ruoli necessari.
@@ -88,3 +88,7 @@ La futura dashboard consentirà di registrare progetti, configurare modelli e bu
 - Modifiche inattese: ferma il lavoro e controlla il diff.
 
 Questa guida traduce e sintetizza le istruzioni operative inglesi; non attiva agenti o installa software.
+
+
+## Scelta della lingua della documentazione
+All'avvio del progetto l'LLM deve chiedere quale lingua aggiuntiva utilizzare oltre all'inglese. Registrare la scelta nei requisiti; non imporre l'italiano. Applicarla ai manuali utente, installazione, amministrazione e sviluppo, in HTML e PDF. Chiedere separatamente le lingue della GUI. Gli esempi italiano/inglese sono illustrativi.
