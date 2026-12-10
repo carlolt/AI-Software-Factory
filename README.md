@@ -23,7 +23,7 @@ By applying the Agentic AI Software Factory methodology, your LLM is instructed 
 - **Internationalization:** implement multilingual support.
 - **Documentation:** generate user, administrator and developer guides.
 - **Installation & Deployment Guide:** every product must ship a separate, versioned installation guide in HTML and PDF, in English (additional languages optional), included in the documentation OCI image. Cover supported and tested hypervisors, operating systems, CPU architectures, minimum/recommended hardware, prerequisites, registry access, prebuilt image retrieval, Docker Compose and Kubernetes where applicable, external configuration files, plugin configuration, secrets, DNS, ports, firewall, TLS, initial setup, health checks, troubleshooting, upgrade, rollback, backup, restore and uninstall. Provide copyable commands and expected results, distinguish tested from planned environments, and validate fresh installation on supported platforms. Never invent commands or results. Missing mandatory installation documentation or failed acceptance checks block release.
-- **User Documentation by Design:** every applicable product must ship a complete, versioned user manual in browser-readable HTML and downloadable PDF, generated from a single maintained documentation source. Deliver the web documentation as a prebuilt OCI image including the PDF. Provide English and Italian initially, accessible navigation, search where supported, installation, configuration, everyday workflows, examples, troubleshooting and actual screenshots where useful. Keep manuals synchronized with the release; QA must validate documented workflows, links, PDF rendering and version consistency. Missing mandatory manuals or failed documentation checks block release. Evaluate reusable documentation generators such as MkDocs before developing custom tooling.
+- **User Documentation by Design:** every applicable product must ship a complete, versioned user manual in browser-readable HTML and downloadable PDF, generated from a single maintained documentation source. Deliver the web documentation as a prebuilt OCI image including the PDF. Provide English and the user-selected additional language, accessible navigation, search where supported, installation, configuration, everyday workflows, examples, troubleshooting and actual screenshots where useful. Keep manuals synchronized with the release; QA must validate documented workflows, links, PDF rendering and version consistency. Missing mandatory manuals or failed documentation checks block release. Evaluate reusable documentation generators such as MkDocs before developing custom tooling.
 - **Installation Guide & System Requirements:** every product release must include a standalone, versioned installation guide in HTML and PDF, in English (additional languages optional), packaged with the documentation OCI image. Publish separate server-side and client-side requirements tables with minimum and recommended CPU, RAM, storage, architecture, supported OS/version, virtualization, container runtime, browser/version, network bandwidth, DNS, ports, TLS, firewall, permissions, dependencies and GPU/VRAM where applicable. Distinguish mandatory and optional requirements, tested compatibility and estimates. Include prerequisites, preflight checks, exact copyable installation steps, external configuration and secrets, plugin setup, verification, troubleshooting, upgrades, rollback and uninstall. QA must validate installation on clean supported environments and record actual results; missing mandatory documentation or validation blocks release.
 - **Container Delivery:** build, test and prepare Docker images for distribution.
 - **Human Governance:** maintain human supervision and approval.
@@ -70,7 +70,7 @@ Destination repository (where the product code belongs):
 https://github.com/carlolt/PiBrain
 
 Programming language: Python 3 (application), Ansible YAML (configuration automation), Terraform HCL (virtual infrastructure, where applicable).
-Documentation languages: English and Italian.
+Documentation languages: English and [your chosen additional language].
 Goal: Build an automated hardware discovery and AI installation workflow.
 
 Read the Factory skill and its required references.
@@ -280,7 +280,7 @@ License selection and employment/IP review precede publication. Founder: Carlo L
 
 ## Cross-project requirement
 
-Apply the [internationalization and localization standard](standards/internationalization.md) to all managed projects, including PiBrain. Audit hardcoded user-facing text, use semantic i18n keys, maintain English and Italian catalogs, and verify localization in CI. Project migrations go through reviewed pull requests and regression tests.
+Apply the [internationalization and localization standard](standards/internationalization.md) to all managed projects, including PiBrain. Audit hardcoded user-facing text, use semantic i18n keys, maintain English and the user-selected additional language catalogs, and verify localization in CI. Project migrations go through reviewed pull requests and regression tests.
 
 
 ## Applied best practices
@@ -295,3 +295,7 @@ Read and apply [Architecture and engineering](standards/architecture.md) and [Se
 > No humans were harmed in the making of this project. One human was involved in directing it, though.
 
 *A tongue-in-cheek tribute to human-directed, AI-assisted development.*
+
+
+## Documentation language selection — mandatory
+At project intake, ask the operator: **Which additional language would you like to use for your product documentation?** English is the default; the operator selects the additional language (or explicitly opts for English only). Record locale(s) in project requirements. Apply the choice to user, installation, administration and developer manuals in HTML and PDF. Ask separately which UI locales are required. Italian is an example, not a mandatory second language. This rule supersedes earlier fixed English/Italian requirements; the Factory's own English and Italian guides remain available.
