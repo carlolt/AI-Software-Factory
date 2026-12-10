@@ -66,7 +66,7 @@ Destination repository (where the product code belongs):
 https://github.com/carlolt/PiBrain
 
 Programming language: Python 3 (application), Ansible YAML (configuration automation), Terraform HCL (virtual infrastructure, where applicable).
-Documentation languages: English and Italian.
+Documentation languages: English and [your chosen additional language].
 Goal: Build an automated hardware discovery and AI installation workflow.
 
 Read the Factory skill and its required references.
@@ -123,7 +123,7 @@ Use standard external configuration formats (YAML, TOML, JSON or INI, with a doc
 
 ## User manual — mandatory HTML and PDF delivery
 
-**User Documentation by Design:** every applicable product must ship a complete, versioned user manual in browser-readable HTML and downloadable PDF, generated from a single maintained documentation source. Deliver the web documentation as a prebuilt OCI image including the PDF. Provide English and Italian initially, accessible navigation, search where supported, installation, configuration, everyday workflows, examples, troubleshooting and actual screenshots where useful. Keep manuals synchronized with the release; QA must validate documented workflows, links, PDF rendering and version consistency. Missing mandatory manuals or failed documentation checks block release. Evaluate reusable documentation generators such as MkDocs before developing custom tooling.
+**User Documentation by Design:** every applicable product must ship a complete, versioned user manual in browser-readable HTML and downloadable PDF, generated from a single maintained documentation source. Deliver the web documentation as a prebuilt OCI image including the PDF. Provide English and the user-selected additional language, accessible navigation, search where supported, installation, configuration, everyday workflows, examples, troubleshooting and actual screenshots where useful. Keep manuals synchronized with the release; QA must validate documented workflows, links, PDF rendering and version consistency. Missing mandatory manuals or failed documentation checks block release. Evaluate reusable documentation generators such as MkDocs before developing custom tooling.
 
 
 ## Installation and deployment guide — mandatory
@@ -134,3 +134,7 @@ Use standard external configuration formats (YAML, TOML, JSON or INI, with a doc
 ## Installation guide and server/client requirements — mandatory
 
 **Installation Guide & System Requirements:** every product release must include a standalone, versioned installation guide in HTML and PDF, in English (additional languages optional), packaged with the documentation OCI image. Publish separate server-side and client-side requirements tables with minimum and recommended CPU, RAM, storage, architecture, supported OS/version, virtualization, container runtime, browser/version, network bandwidth, DNS, ports, TLS, firewall, permissions, dependencies and GPU/VRAM where applicable. Distinguish mandatory and optional requirements, tested compatibility and estimates. Include prerequisites, preflight checks, exact copyable installation steps, external configuration and secrets, plugin setup, verification, troubleshooting, upgrades, rollback and uninstall. QA must validate installation on clean supported environments and record actual results; missing mandatory documentation or validation blocks release.
+
+
+## Documentation language selection — mandatory
+At project intake, ask the operator: **Which additional language would you like to use for your product documentation?** English is the default; the operator selects the additional language (or explicitly opts for English only). Record locale(s) in project requirements. Apply the choice to user, installation, administration and developer manuals in HTML and PDF. Ask separately which UI locales are required. Italian is an example, not a mandatory second language. This rule supersedes earlier fixed English/Italian requirements; the Factory's own English and Italian guides remain available.
