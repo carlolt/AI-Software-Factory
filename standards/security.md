@@ -4,3 +4,8 @@ Before design approval: threat model trust boundaries, data flows, prompt inject
 
 ## Architecture security controls
 Where applicable require Vault or equivalent secrets management, scoped workload identities and rotation; OIDC SSO/MFA, OAuth2 scoped service identities, issuer/audience/signature/expiry validation; server-side default-deny RBAC and resource/tenant isolation. Versioned API schemas, validation, pagination, idempotency, rate limits, signed webhooks, TLS and audit. Treat inbound payloads as untrusted; redact secrets, restrict egress, prevent SSRF and prompt injection. No direct LLM access to secrets stores. Isolate untrusted plugins out of process; require versioned contracts, capability declarations and explicit authorization. Test denied access, tenant isolation, secret-store outage and rotation, invalid tokens, malformed input, plugin isolation and recovery. No infrastructure mutation by default; delegate approved changes to scoped executors. Select equivalent technologies through ADR rather than mandate specific vendors.
+
+
+## External identity and credential configuration
+
+Use standard external configuration formats (YAML, TOML, JSON or INI, with a documented schema). Never hardcode usernames, account identifiers, passwords, API keys or tokens. Configure usernames externally; retrieve passwords and other secrets from Vault or equivalent secret managers or securely mounted secrets. Never commit real credentials to Git or embed them in OCI images. Validate configuration and scan source, configuration and images for embedded credentials in CI.
