@@ -12,7 +12,7 @@ Destination repository (where the product code belongs):
 https://github.com/carlolt/PiBrain
 
 Programming language: Python 3 (application), Ansible YAML (configuration automation), Terraform HCL (virtual infrastructure, where applicable).
-Documentation languages: English and Italian.
+Documentation languages: English and [your chosen additional language].
 Goal: Build an automated hardware discovery and AI installation workflow.
 
 Read the Factory skill and its required references.
@@ -286,7 +286,7 @@ License selection and employment/IP review precede publication. Founder: Carlo L
 
 ## Cross-project requirement
 
-Apply the [internationalization and localization standard](standards/internationalization.md) to all managed projects, including PiBrain. Audit hardcoded user-facing text, use semantic i18n keys, maintain English and Italian catalogs, and verify localization in CI. Project migrations go through reviewed pull requests and regression tests.
+Apply the [internationalization and localization standard](standards/internationalization.md) to all managed projects, including PiBrain. Audit hardcoded user-facing text, use semantic i18n keys, maintain English and the user-selected additional language catalogs, and verify localization in CI. Project migrations go through reviewed pull requests and regression tests.
 
 
 ## Bundled source: docs/agent-setup.md (blob a3e9b256be7f9aed3f549bcbd3bd9fcf1a3a6ace)
@@ -658,10 +658,10 @@ Deliver prebuilt versioned OCI images including documentation, Compose manifests
 
 # Internationalization (i18n) and Localization (l10n)
 
-Mandatory cross-product standard. English is the default language; Italian is the initial additional locale. Support additional locales without source code changes. Externalize UI strings, notifications, validation messages and user-facing documentation. Use Unicode UTF-8, BCP 47 locale identifiers, ICU/CLDR formatting and pluralization, locale-aware dates, numbers, currencies and time zones. Support language selection per user, fallback locales, right-to-left layouts and accessible translated interfaces. Evaluate i18next/react-i18next and Django gettext where applicable. Keep API identifiers and machine-readable errors stable across locales. Version translation catalogs with releases; review AI-generated translations for accuracy, especially security and legal content. Test missing keys, fallback, pluralization, pseudo-localization, text expansion, RTL, locale formatting and accessibility. Include localized documentation in versioned OCI documentation images. CI must detect missing mandatory translations and block releases when required localization checks fail. No implementation or tests yet.
+Mandatory cross-product standard. English is the default language; the additional locale is selected by the user. Support additional locales without source code changes. Externalize UI strings, notifications, validation messages and user-facing documentation. Use Unicode UTF-8, BCP 47 locale identifiers, ICU/CLDR formatting and pluralization, locale-aware dates, numbers, currencies and time zones. Support language selection per user, fallback locales, right-to-left layouts and accessible translated interfaces. Evaluate i18next/react-i18next and Django gettext where applicable. Keep API identifiers and machine-readable errors stable across locales. Version translation catalogs with releases; review AI-generated translations for accuracy, especially security and legal content. Test missing keys, fallback, pluralization, pseudo-localization, text expansion, RTL, locale formatting and accessibility. Include localized documentation in versioned OCI documentation images. CI must detect missing mandatory translations and block releases when required localization checks fail. No implementation or tests yet.
 
 ## Automatic localization refactoring
-Agents must detect existing hardcoded user-facing strings in any language, extract semantic translation keys, preserve original meaning and migrate UI labels, validation errors, notifications and user-facing alarms into locale catalogs. Generate English and Italian translations, preserving placeholders, plural forms and context. Use AST-aware tooling where possible, not indiscriminate text replacement. Exclude protocol identifiers, machine-readable error codes, secrets and user-provided data. Review ambiguous translations and test behavior before merging. CI must detect new hardcoded user-facing strings with documented exceptions. Apply to existing and newly generated code. No migration or tests executed yet.
+Agents must detect existing hardcoded user-facing strings in any language, extract semantic translation keys, preserve original meaning and migrate UI labels, validation errors, notifications and user-facing alarms into locale catalogs. Generate English and user-selected additional-language translations, preserving placeholders, plural forms and context. Use AST-aware tooling where possible, not indiscriminate text replacement. Exclude protocol identifiers, machine-readable error codes, secrets and user-provided data. Review ambiguous translations and test behavior before merging. CI must detect new hardcoded user-facing strings with documented exceptions. Apply to existing and newly generated code. No migration or tests executed yet.
 
 
 ## Start task
@@ -669,3 +669,7 @@ Target repository or supplied files: [insert]
 Goal: [insert]
 Budget and permissions: [insert]
 First report capabilities and propose a plan.
+
+
+## Documentation language selection — mandatory
+At project intake, ask the operator: **Which additional language would you like to use for your product documentation?** English is the default; the operator selects the additional language (or explicitly opts for English only). Record locale(s) in project requirements. Apply the choice to user, installation, administration and developer manuals in HTML and PDF. Ask separately which UI locales are required. Italian is an example, not a mandatory second language. This rule supersedes earlier fixed English/Italian requirements; the Factory's own English and Italian guides remain available.
