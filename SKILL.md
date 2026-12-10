@@ -156,3 +156,6 @@ At project intake, ask the operator: **Which additional language would you like 
 ## Project configuration options
 
 Read [OPTIONS.md](OPTIONS.md) before planning; collect and confirm options, record defaults and explicit overrides, and report unsupported settings.
+
+
+**[Automation catalog and dashboard](AUTOMATIONS.md)** — operator-selected automation templates, configurable defaults, approval gates and mandatory GUI/API visibility of execution results for applicable products.
