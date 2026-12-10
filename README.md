@@ -14,6 +14,7 @@ By applying the Agentic AI Software Factory methodology, your LLM is instructed 
 - **Container by Design:** design for containerized execution from the outset; deliver prebuilt, tested, versioned Docker/OCI images, including documentation, with persistent data and external secrets.
 - **Development:** generate secure, maintainable and well-documented code.
 - **Security:** perform vulnerability assessments and security testing.
+- **DevSecOps by Design:** apply mandatory [DevOps](standards/devops.md), [SecOps](standards/secops.md) and [DevSecOps](standards/devsecops.md) standards throughout the lifecycle, including CI/CD, IaC, GitOps, SRE, automated rollback, incident response, vulnerability management, SAST/DAST/SCA, signed artifacts, SBOM and continuous compliance. Read all three standards before planning; map every control to applicability, owner, acceptance criteria and actual evidence. Missing mandatory evidence blocks release; deployment requires authorization.
 - **Privacy:** address GDPR and Privacy by Design requirements.
 - **Enterprise Integration:** support applicable LDAP, LDAPS, Active Directory and SSO standards.
 - **Logging & Observability:** generate structured application, security and audit logs; support Syslog (RFC 5424, TLS transport where applicable), OpenTelemetry, metrics, tracing and integration with existing monitoring and SIEM platforms. Redact secrets and personal data and enforce configurable retention.
