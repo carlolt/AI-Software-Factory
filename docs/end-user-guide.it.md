@@ -1,5 +1,15 @@
 # AI Software Factory — Guida utente in italiano
 
+## Avvio rapido — anche da una foto
+
+Copia queste tre righe oppure fotografale con lo smartphone e invia la foto a un assistente AI compatibile con immagini. L'assistente deve poter leggere il link e i riferimenti autorizzati; se non può, chiedere i file. Le istruzioni complete restano nella skill.
+
+```text
+Leggi e applica tutte le istruzioni di:
+https://github.com/carlolt/AI-Software-Factory/blob/main/SKILL.md
+Guidami nella definizione del mio progetto e attendi la mia approvazione prima di procedere.
+```
+
 [English version](end-user-guide.md) | [README](../README.md)
 
 ## Obiettivo
