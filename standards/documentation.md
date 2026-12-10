@@ -23,3 +23,8 @@ Use descriptive identifiers, consistent formatting, small cohesive functions, ty
 
 ## Documentation language selection — mandatory
 At project intake, ask the operator: **Which additional language would you like to use for your product documentation?** English is the default; the operator selects the additional language (or explicitly opts for English only). Record locale(s) in project requirements. Apply the choice to user, installation, administration and developer manuals in HTML and PDF. Ask separately which UI locales are required. Italian is an example, not a mandatory second language. This rule supersedes earlier fixed English/Italian requirements; the Factory's own English and Italian guides remain available.
+
+
+## Mandatory Python module docstrings
+
+Every Python source file, including scripts, tests and package initializers, must begin with a concise, accurate English module docstring describing its purpose and principal responsibilities, before imports (after any required shebang or encoding declaration). Follow PEP 257. Explain inputs, outputs or side effects when non-obvious. Keep docstrings synchronized with actual behavior. Developer and Code Reviewer must verify this requirement; QA must check it using existing lint tooling (evaluate Ruff D100/D104 and an AST-based check for all files before writing custom tooling). Missing or misleading module descriptions block acceptance. Apply to new and modified files and plan remediation of existing files.
