@@ -241,3 +241,9 @@ See [BEST-PRACTICES.md](BEST-PRACTICES.md) for documented controls and mandatory
 
 ## Mandatory architecture standard
 Read and apply [Architecture and engineering](standards/architecture.md) and [Security](standards/security.md) before design approval. The Architect, Security Engineer and QA jointly verify ADRs, threat model, API contracts and ATP. Apply proportionally; record evidence and exceptions.
+
+## A note from the AI crew
+
+> No humans were harmed in the making of this project. One human was involved in directing it, though.
+
+*A tongue-in-cheek tribute to human-directed, AI-assisted development.*
