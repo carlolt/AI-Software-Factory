@@ -26,7 +26,7 @@ Destination repository (where the product code belongs):
 https://github.com/carlolt/PiBrain
 
 Programming language: Python 3 (application), Ansible YAML (configuration automation), Terraform HCL (virtual infrastructure, where applicable).
-Documentation languages: English and Italian.
+Documentation languages: English and [your chosen additional language].
 Goal: Build an automated hardware discovery and AI installation workflow.
 
 Read the Factory skill and its required references.
@@ -140,3 +140,7 @@ OCI images, supported hardware sizing, installation commands, provider setup, sc
 
 ## Troubleshooting
 Repository missing: check account and scoped authorization. Read-only: request appropriate permission or use a fork if allowed. No PR: ask for the branch and create a PR through GitHub if authorized. No tests: use an execution-capable environment; never invent results. Cost unknown: stop and check provider billing. Unexpected changes: stop work and inspect the diff before approving anything.
+
+
+## Documentation language selection — mandatory
+At project intake, ask the operator: **Which additional language would you like to use for your product documentation?** English is the default; the operator selects the additional language (or explicitly opts for English only). Record locale(s) in project requirements. Apply the choice to user, installation, administration and developer manuals in HTML and PDF. Ask separately which UI locales are required. Italian is an example, not a mandatory second language. This rule supersedes earlier fixed English/Italian requirements; the Factory's own English and Italian guides remain available.
