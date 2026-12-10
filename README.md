@@ -1,5 +1,7 @@
 # AI Software Factory — Agentic AI for Software Engineering
 
+**[Automation by Design](AUTOMATIONS.md):** recommend predefined workflows and support operator-requested LLM-generated automations, with configuration, validation and explicit activation approval.
+
 **[Configuration options and default values](OPTIONS.md)** — review and confirm applicable project options during intake.
 
 ## What AI Software Factory does for your project
