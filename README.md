@@ -1,5 +1,27 @@
 # AI Software Factory — Agentic AI for Software Engineering
 
+## What AI Software Factory does for your project
+
+By applying the Agentic AI Software Factory methodology, your LLM is instructed to:
+
+- **Market Analysis:** analyze competitors, customer needs, features and pricing.
+- **Innovation:** identify opportunities and competitive advantages.
+- **Architecture:** apply modern software engineering standards and best practices.
+- **Development:** generate secure, maintainable and well-documented code.
+- **Security:** perform vulnerability assessments and security testing.
+- **Privacy:** address GDPR and Privacy by Design requirements.
+- **Enterprise Integration:** support applicable LDAP, SSO, logging and monitoring standards.
+- **Quality Assurance:** execute functional, performance and scalability tests.
+- **Cost Optimization:** evaluate CAPEX, OPEX and hardware requirements.
+- **Internationalization:** implement multilingual support.
+- **Documentation:** generate user, administrator and developer guides.
+- **Container Delivery:** build, test and prepare Docker images for distribution.
+- **Human Governance:** maintain human supervision and approval.
+
+**From your idea to professionally engineered software.**
+
+Execution depends on the LLM's actual tools, permissions and approved scope. Missing capabilities and unexecuted tests must be reported; documented requirements are not proof of implementation or compliance.
+
 **Agentic AI for the software development lifecycle — from idea to production, with human oversight.**
 
 AI Software Factory is a human-governed agentic AI framework and documented workflow for multi-agent software engineering, automated coding, testing, DevSecOps, documentation and container delivery. The autonomous agentic AI runtime is planned; the manual workflow is available today through compatible coding assistants.
