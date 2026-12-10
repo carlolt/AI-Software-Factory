@@ -1,0 +1,3 @@
+# Mandatory engineering policy: Reuse First, Build Last
+
+Before implementing any feature, research existing open-source solutions and reusable internal components. Evaluate functional coverage, license compatibility, security/CVEs, maintenance, performance, interoperability and deployment constraints. Prefer integration via APIs, SDKs or plugins; extend existing components where appropriate. Develop new code only for documented gaps or differentiating capabilities. Record candidates, evidence, rejection reasons and the final decision in an ADR before implementation. AI development agents must enforce this gate for every feature. Never assume a component is suitable without validation.
