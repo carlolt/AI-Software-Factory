@@ -143,3 +143,8 @@ At project intake, ask the operator: **Which additional language would you like 
 ## Mandatory DevOps, SecOps and DevSecOps
 
 **DevSecOps by Design:** apply mandatory [DevOps](standards/devops.md), [SecOps](standards/secops.md) and [DevSecOps](standards/devsecops.md) standards throughout the lifecycle, including CI/CD, IaC, GitOps, SRE, automated rollback, incident response, vulnerability management, SAST/DAST/SCA, signed artifacts, SBOM and continuous compliance. Read all three standards before planning; map every control to applicability, owner, acceptance criteria and actual evidence. Missing mandatory evidence blocks release; deployment requires authorization.
+
+
+## Mandatory operational engineering standards
+
+**DevOps, SecOps, DevSecOps & SRE by Design:** apply mandatory [DevOps](standards/devops.md), [SecOps](standards/secops.md), [DevSecOps](standards/devsecops.md) and [SRE](standards/sre.md) standards before planning and throughout implementation, validation and release. Require CI/CD, IaC, GitOps, secure supply chain, continuous vulnerability management, incident response, SLI/SLO/SLA where applicable, resilience, capacity planning and tested disaster recovery. Record applicability, actual evidence and approved exceptions; missing mandatory evidence blocks release. Human approval is required for deployment.
