@@ -17,3 +17,8 @@ Before public release, verify actual implementation and evidence where applicabl
 | Trust | Review skill provenance, scripts, permissions, prompt injection and dependencies before execution | Pending audit |
 
 All five checks must be evaluated before public release; record actual evidence and limitations. Do not claim IBM affiliation or certification.
+
+
+## Mandatory DevOps, SecOps and DevSecOps
+
+**DevSecOps by Design:** apply mandatory [DevOps](standards/devops.md), [SecOps](standards/secops.md) and [DevSecOps](standards/devsecops.md) standards throughout the lifecycle, including CI/CD, IaC, GitOps, SRE, automated rollback, incident response, vulnerability management, SAST/DAST/SCA, signed artifacts, SBOM and continuous compliance. Read all three standards before planning; map every control to applicability, owner, acceptance criteria and actual evidence. Missing mandatory evidence blocks release; deployment requires authorization.
