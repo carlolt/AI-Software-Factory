@@ -104,3 +104,8 @@ Read and apply [Architecture and engineering](standards/architecture.md) and [Se
 
 ## Confidentiality of internal references
 Generalize reusable engineering principles from authorized internal projects. Never disclose private project names, repository URLs, proprietary code or implementation details in public deliverables without explicit authorization. Review current files and Git history before publication.
+
+
+## Configuration by Design — mandatory
+
+**Configuration by Design:** prohibit hardcoded deployment-specific IP addresses, subnets, URLs, endpoints, hostnames, FQDNs, ports and filesystem paths in application code. Use external versioned configuration schemas, YAML/TOML or equivalent files, environment overrides and DNS-based service discovery where appropriate. Validate configuration at startup; document defaults, precedence and examples. Store credentials and tokens separately in secret managers or mounted secrets, never in source, images or plaintext configuration committed to Git. Support environment-specific configuration without rebuilding images. CI must detect hardcoded deployment values and require documented exceptions for protocol constants, public documentation links, loopback and synthetic test fixtures. Test portability across environments.
