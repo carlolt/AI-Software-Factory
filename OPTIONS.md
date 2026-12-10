@@ -1,45 +1,38 @@
-# AI Software Factory — Configuration Options and Defaults
+# AI Software Factory — Configuration Options
 
-This is the operator-facing policy catalog, not an implemented runtime configuration schema. The LLM must present applicable options at project intake, record choices in a standard external configuration file, and obtain approval before implementation. Defaults are proposed unless already mandated by the Factory standards.
+These are project design defaults, not executable Factory runtime settings. The LLM must collect and confirm applicable options during project intake and record them in a versioned external configuration file. Defaults are proposals unless already mandated by the engineering standards.
 
-| Option | Default | Override |
-|---|---|---|
-| High availability | Enabled | Explicit opt-out; validate infrastructure |
-| Advanced resilience | Enabled | Explicit opt-out |
-| Health checks | Enabled | Mandatory |
-| Security and data integrity | Enabled | Mandatory |
-| API First | Enabled | Mandatory for applicable interfaces |
-| Web GUI | Enabled | Document headless exceptions |
-| Container delivery | Enabled | Mandatory where applicable |
-| Vendor-neutral plugins | Enabled | Mandatory for replaceable integrations |
-| External configuration | Enabled | Mandatory |
-| External secrets | Enabled | Mandatory |
-| Structured logging and audit | Enabled | Mandatory where applicable |
-| Syslog integration | Enabled where applicable | Configure destination; no unauthorized transmission |
-| OpenTelemetry | Enabled where applicable | Configure exporter |
-| CI/CD, DevSecOps and SRE checks | Enabled | Mandatory applicable gates |
-| Production deployment | Disabled | Separate human approval |
-| Documentation HTML and PDF | Enabled | Mandatory |
-| Primary documentation language | English | English baseline |
-| Additional documentation language | Ask operator | User-selected or explicit English-only |
-| UI languages | Ask operator | User-selected |
-| Programming language | Ask operator | Architect proposes if unspecified |
-| Budget | Ask operator | No unapproved expenditure |
-| Provider plugins and endpoints | Ask operator | No hardcoded vendor or endpoint |
-| Configuration format | YAML (proposed) | TOML, JSON or INI |
+| Option | Default | Allowed values | Notes |
+|---|---|---|---|
+| High availability | true | true / false | Requires suitable infrastructure; explicit opt-out |
+| Advanced resilience | true | true / false | Document impact and test both modes |
+| Health checks | true | true | Mandatory |
+| Security controls | true | true | Mandatory |
+| Data integrity | true | true | Mandatory |
+| Primary documentation language | en | en | English baseline |
+| Additional documentation language | ask user | BCP 47 locale / none | Explicit user choice |
+| UI languages | ask user | BCP 47 locale list | Separate from documentation |
+| Programming language | ask user | supported language/version | Architect proposes if unspecified |
+| Provider plugins | ask user | supported provider IDs | External configuration; validate capabilities |
+| Budget | ask user | approved amount and currency | No unapproved expenditure |
+| API-first design | true | true where applicable | Document justified non-applicability |
+| Web GUI | true | true / justified non-applicability | Headless components may be exempt |
+| Container delivery | true | true where applicable | Document justified exceptions |
+| Human approval gates | true | true | Mandatory |
+| DevOps / SecOps / DevSecOps / SRE standards | true | true | Mandatory evaluation; individual controls proportionate to scope |
 
-## Illustrative configuration
+## Example project configuration
+
 ```yaml
 high_availability:
   enabled: true
 resilience:
   enabled: true
 documentation:
-  formats: [html, pdf]
   primary_language: en
-  additional_language: null # ask operator
-deployment:
-  production_enabled: false
+  additional_language: null # ask operator; null is unresolved until confirmed
 ```
 
-These keys are illustrative, not a claim of executable support. Validate actual schemas and prerequisites. Record all deviations, impacts and approvals. Do not silently downgrade security, integrity or mandatory validation. Test supported modes and document hardware requirements.
+Use YAML, TOML, JSON or INI with a documented schema. Never embed credentials or deployment-specific addresses in source. Validate prerequisites, record explicit opt-outs and test supported configurations. Do not treat unavailable infrastructure as successful HA. Do not disable mandatory security or release gates.
+
+See [README](README.md), [SKILL](SKILL.md) and [SRE standard](standards/sre.md). Update this catalog whenever options or defaults change.
