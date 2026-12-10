@@ -1,4 +1,8 @@
-# AI Software Factory — From Idea to Production Challenge
+# AI Software Factory — Agentic AI for Software Engineering
+
+**Agentic AI for the software development lifecycle — from idea to production, with human oversight.**
+
+AI Software Factory is a human-governed agentic AI framework and documented workflow for multi-agent software engineering, automated coding, testing, DevSecOps, documentation and container delivery. The autonomous agentic AI runtime is planned; the manual workflow is available today through compatible coding assistants.
 
 ## Quick start — even from a photo
 
@@ -177,7 +181,7 @@ Review the proposed changes and actual test results. Ask for corrections if need
 
 The Factory is domain-independent. Networking, optical engineering and other specialist domains belong to managed projects, not the Factory core. No DWDM knowledge is required. ChatGPT control through MCP, automated agents and container delivery are target capabilities, not currently operational.
 
-## AI Agents — Roles and Responsibilities
+## Agentic AI — Agent Roles and Responsibilities
 
 The Factory creates or activates configurable specialist agent instances according to the project, approved workflow, permissions and budget. Agents are software workers using configurable LLMs and tools, not separately trained models.
 
