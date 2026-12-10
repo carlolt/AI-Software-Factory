@@ -151,3 +151,8 @@ At project intake, ask the operator: **Which additional language would you like 
 
 
 **High Availability and advanced resilience — optional, enabled by default:** expose separate external configuration switches for HA and advanced resilience. Default to enabled for applicable services; validate prerequisites and report insufficient infrastructure rather than silently claiming HA. Allow explicit opt-out for single-node or budget-constrained deployments, document availability impact and require operator acknowledgement. Keep basic health checks, data integrity, security and recovery requirements mandatory. Test both supported modes and document resource requirements.
+
+
+## Project configuration options
+
+Read [OPTIONS.md](OPTIONS.md) before planning; collect and confirm options, record defaults and explicit overrides, and report unsupported settings.
