@@ -15,7 +15,7 @@ By applying the Agentic AI Software Factory methodology, your LLM is instructed 
 - **Privacy:** address GDPR and Privacy by Design requirements.
 - **Enterprise Integration:** support applicable LDAP, LDAPS, Active Directory and SSO standards.
 - **Logging & Observability:** generate structured application, security and audit logs; support Syslog (RFC 5424, TLS transport where applicable), OpenTelemetry, metrics, tracing and integration with existing monitoring and SIEM platforms. Redact secrets and personal data and enforce configurable retention.
-- **Quality Assurance:** execute functional, performance and scalability tests.
+- **Testing by Design:** define acceptance tests before implementation; execute functional, regression, security, privacy, performance, scalability and deployment checks with reproducible evidence and mandatory release gates. See [Testing standard](standards/testing.md).
 - **Cost Optimization:** evaluate CAPEX, OPEX and hardware requirements.
 - **Internationalization:** implement multilingual support.
 - **Documentation:** generate user, administrator and developer guides.
