@@ -114,3 +114,8 @@ Generalize reusable engineering principles from authorized internal projects. Ne
 ## External identity and credential configuration
 
 Use standard external configuration formats (YAML, TOML, JSON or INI, with a documented schema). Never hardcode usernames, account identifiers, passwords, API keys or tokens. Configure usernames externally; retrieve passwords and other secrets from Vault or equivalent secret managers or securely mounted secrets. Never commit real credentials to Git or embed them in OCI images. Validate configuration and scan source, configuration and images for embedded credentials in CI.
+
+
+## Vendor-neutral plugin architecture — mandatory
+
+**Vendor-Neutral & Plugin-Based Architecture by Design:** isolate vendor-specific and replaceable technology integrations behind versioned, documented, vendor-neutral interfaces and capability contracts. Implement provider-specific behavior in dedicated plugins/adapters, not the core. Select, enable and configure plugins through external standard YAML, TOML, JSON or INI configuration with validated schemas; support multiple named instances where applicable. Keep endpoints, identities and secret references external. Provide a plugin SDK, lifecycle, compatibility matrix, capability discovery, contract tests, failure isolation, scoped permissions and documented extension examples. Do not silently assume feature parity between providers. Require ADRs for unavoidable core technology dependencies and document portability limits; avoid unnecessary abstraction. Validate provider substitution without core changes or image rebuild where supported; new plugins may require their own OCI artifact. No implementation or tests implied.
