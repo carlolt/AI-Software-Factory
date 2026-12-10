@@ -8,6 +8,7 @@ By applying the Agentic AI Software Factory methodology, your LLM is instructed 
 - **Innovation:** identify opportunities and competitive advantages.
 - **Architecture:** apply modern software engineering standards and best practices.
 - **API First:** design secure, versioned and documented API contracts before implementation; ensure GUI/API functional parity where applicable.
+- **Web GUI by Design:** provide an accessible, responsive, browser-based interface for applicable products, including configuration, administration, monitoring and routine operations; use documented APIs exclusively, enforce server-side authorization, support localization and mobile access, and validate GUI/API parity. Document justified exceptions for headless components.
 - **Container by Design:** design for containerized execution from the outset; deliver prebuilt, tested, versioned Docker/OCI images, including documentation, with persistent data and external secrets.
 - **Development:** generate secure, maintainable and well-documented code.
 - **Security:** perform vulnerability assessments and security testing.
