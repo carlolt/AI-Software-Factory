@@ -36,3 +36,6 @@ documentation:
 Use YAML, TOML, JSON or INI with a documented schema. Never embed credentials or deployment-specific addresses in source. Validate prerequisites, record explicit opt-outs and test supported configurations. Do not treat unavailable infrastructure as successful HA. Do not disable mandatory security or release gates.
 
 See [README](README.md), [SKILL](SKILL.md) and [SRE standard](standards/sre.md). Update this catalog whenever options or defaults change.
+
+
+**[Automation catalog and dashboard](AUTOMATIONS.md)** — operator-selected automation templates, configurable defaults, approval gates and mandatory GUI/API visibility of execution results for applicable products.
