@@ -111,7 +111,7 @@ The skill defines agent selection, development, tests, security and documentatio
 
 AI Software Factory defines how to turn **a software request into a GitHub pull request you can review**. You give a coding assistant a repository, a goal and the checks that must pass. It works on a branch and reports the changes, test results and open issues. You decide whether to merge.
 
-Use this workflow for features, fixes, tests and documentation across projects such as an infrastructure management project and Enterprise Second Brain. The planned platform will also coordinate specialist agents and track cost, permissions and approvals across repositories.
+Use this workflow for features, fixes, tests and documentation across projects across different application domains. The planned platform will also coordinate specialist agents and track cost, permissions and approvals across repositories.
 
 ## Start here
 
@@ -270,7 +270,7 @@ Define goals, priorities, budget and permissions; approve critical decisions, me
 | Verify | QA reviews the diff and runs applicable tests. A documentation agent updates usage instructions as needed. |
 | Approve | The operator reviews the pull request and approves merges, deployment and spending increases. |
 
-Each task will have a budget, deadline and audit trail. The emergency stop is intended to block new work and cancel jobs on workers that support cancellation. First target projects are an infrastructure management project and Enterprise Second Brain. Quality, cost and usability will be benchmarked against existing workflows.
+Each task will have a budget, deadline and audit trail. The emergency stop is intended to block new work and cancel jobs on workers that support cancellation. Quality, cost and usability will be benchmarked against existing workflows.
 
 ## Architecture and roadmap
 
@@ -286,7 +286,7 @@ License selection and employment/IP review precede publication. Founder: Carlo L
 
 ## Cross-project requirement
 
-Apply the [internationalization and localization standard](standards/internationalization.md) to all managed projects, including an infrastructure management project, OpenROA, Enterprise Second Brain, SME Second Brain, Home Second Brain, PiBrain and AI Software Factory. Audit hardcoded user-facing text, use semantic i18n keys, maintain English and Italian catalogs, and verify localization in CI. Project migrations go through reviewed pull requests and regression tests.
+Apply the [internationalization and localization standard](standards/internationalization.md) to all managed projects, including PiBrain. Audit hardcoded user-facing text, use semantic i18n keys, maintain English and Italian catalogs, and verify localization in CI. Project migrations go through reviewed pull requests and regression tests.
 
 
 ## Bundled source: docs/agent-setup.md (blob a3e9b256be7f9aed3f549bcbd3bd9fcf1a3a6ace)
