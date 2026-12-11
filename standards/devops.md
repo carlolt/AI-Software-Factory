@@ -8,3 +8,12 @@
 - Observability and SRE: structured logs, Syslog, OpenTelemetry, metrics, traces, actionable alerts, SLI/SLO/error budgets, SLA where contractual, capacity planning and DORA metrics.
 - Disaster recovery: define RPO/RTO, encrypted backups, restore drills, failure scenarios and operational runbooks.
 - QA records pipeline runs, deployment/rollback/restore evidence and measured results. Missing mandatory evidence blocks release. Document applicability and approved exceptions; never deploy without authorization.
+
+## Git workflow and integration discipline — mandatory for all managed projects
+
+- Work on short-lived feature branches or isolated worktrees from a verified base revision. Never commit directly to main during feature development. Assign one integration owner per branch; coordinate file ownership and serialize overlapping writes.
+- Batch related code, tests, configuration and documentation into coherent, reviewable commits. Avoid per-file or cosmetic micro-commits; do not impose an arbitrary commit count. Use descriptive commit messages and preserve meaningful history.
+- Run applicable local lint, unit and regression checks before committing a completed feature; record unavailable checks as NOT RUN. CI must validate the exact candidate revision before merge. Never bypass required checks.
+- Synchronize with the target branch before integration, inspect both sides of conflicts and preserve intended changes. Resolve conflicts in the feature branch, rerun affected tests, and verify mergeability. Never blindly choose ours/theirs or force-push shared history. Escalate ambiguous changes to the operator.
+- Prefer squash merge for a coherent approved feature PR where repository policy permits; preserve PR review and test evidence. Human approval remains mandatory before merging, publishing or deploying.
+- Orchestrator records branch owner, base/head revisions, changed files, checks and blockers. Use atomic multi-file commits where supported; if tooling only supports individual writes, disclose the limitation and avoid concurrent writes. Do not claim automated enforcement until branch protections and CI controls are actually configured and verified.
