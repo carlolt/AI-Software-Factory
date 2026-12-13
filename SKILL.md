@@ -168,3 +168,8 @@ Read [OPTIONS.md](OPTIONS.md) before planning; collect and confirm options, reco
 ## Mandatory Python module docstrings
 
 Every Python source file, including scripts, tests and package initializers, must begin with a concise, accurate English module docstring describing its purpose and principal responsibilities, before imports (after any required shebang or encoding declaration). Follow PEP 257. Explain inputs, outputs or side effects when non-obvious. Keep docstrings synchronized with actual behavior. Developer and Code Reviewer must verify this requirement; QA must check it using existing lint tooling (evaluate Ruff D100/D104 and an AST-based check for all files before writing custom tooling). Missing or misleading module descriptions block acceptance. Apply to new and modified files and plan remediation of existing files.
+
+
+## Human-like technical writing and decision rationale — mandatory
+
+Apply [the documentation standard](standards/documentation.md) to all Factory and managed-project deliverables. Write fluent, natural, technically rigorous prose in every approved language. Explain why significant architecture and technology choices were made, alternatives, trade-offs and supporting evidence through ADRs. Use examples and coherent explanations rather than excessive lists or boilerplate. Technical Writer, Reviewer and QA verify clarity, accuracy and rationale before acceptance. Do not misrepresent authorship or claim unverified results.
