@@ -315,3 +315,8 @@ At project intake, ask the operator: **Which additional language would you like 
 ## Configuration options and defaults
 
 See [Configuration Options and Defaults](OPTIONS.md). At project intake, present applicable options, record operator overrides and validate prerequisites before implementation. Mandatory gates cannot be disabled.
+
+
+## Human-like technical writing and decision rationale — mandatory
+
+Apply [the documentation standard](standards/documentation.md) to all Factory and managed-project deliverables. Write fluent, natural, technically rigorous prose in every approved language. Explain why significant architecture and technology choices were made, alternatives, trade-offs and supporting evidence through ADRs. Use examples and coherent explanations rather than excessive lists or boilerplate. Technical Writer, Reviewer and QA verify clarity, accuracy and rationale before acceptance. Do not misrepresent authorship or claim unverified results.
