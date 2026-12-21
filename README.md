@@ -1,5 +1,7 @@
 # AI Software Factory — Agentic AI for Software Engineering
 
+**[Project Control Room by Design](standards/project-control-room.md)** — maintain a versioned, independent Control Room in each managed repository, using the [reusable templates](templates/control-room/README.md) for roadmap, status, features, tests, benchmarks, ADRs, procedures and a structured portfolio summary. A central dashboard may aggregate authorized records; no automatic GitHub writes, merge or deployment.
+
 **[Automation catalog and dashboard](AUTOMATIONS.md)** — operator-selected automation templates, configurable defaults, approval gates and mandatory GUI/API visibility of execution results for applicable products.
 
 **[Automation by Design](AUTOMATIONS.md):** recommend predefined workflows and support operator-requested LLM-generated automations, with configuration, validation and explicit activation approval.
