@@ -1,0 +1,14 @@
+{
+  "schema_version": "1.0",
+  "project_id": "replace-with-project-id",
+  "standard_revision": null,
+  "reviewed_revision": null,
+  "updated_on": null,
+  "locales": [
+    "en"
+  ],
+  "phase": "planned",
+  "items": [],
+  "blockers": [],
+  "next_actions": []
+}
