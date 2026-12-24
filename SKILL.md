@@ -173,3 +173,8 @@ Every Python source file, including scripts, tests and package initializers, mus
 ## Human-like technical writing and decision rationale — mandatory
 
 Apply [the documentation standard](standards/documentation.md) to all Factory and managed-project deliverables. Write fluent, natural, technically rigorous prose in every approved language. Explain why significant architecture and technology choices were made, alternatives, trade-offs and supporting evidence through ADRs. Use examples and coherent explanations rather than excessive lists or boilerplate. Technical Writer, Reviewer and QA verify clarity, accuracy and rationale before acceptance. Do not misrepresent authorship or claim unverified results.
+
+
+## Project Control Room by Design — mandatory
+
+Read [Project Control Room standard](standards/project-control-room.md) before planning and apply its [templates](templates/control-room/README.md) to each authorized destination repository. Inspect existing artifacts first; reuse canonical docs by reference. Maintain the dated SAL, priorities, traceable requirements, test/benchmark evidence, ADRs, procedures and versioned machine-readable summary. Include the Control Room in the proposed scope and use an isolated branch and draft PR after human approval. A dashboard may aggregate authorized records read-only; do not imply a runtime exists or write to repositories through the dashboard without explicit authorization. Never report planned items as verified results.
