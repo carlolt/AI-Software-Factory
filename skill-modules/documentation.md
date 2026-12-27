@@ -1,0 +1,20 @@
+# Documentation — AI Software Factory
+
+## User manual — mandatory HTML and PDF delivery
+
+**User Documentation by Design:** every applicable product must ship a complete, versioned user manual in browser-readable HTML and downloadable PDF, generated from a single maintained documentation source. Deliver the web documentation as a prebuilt OCI image including the PDF. Provide English and the user-selected additional language, accessible navigation, search where supported, installation, configuration, everyday workflows, examples, troubleshooting and actual screenshots where useful. Keep manuals synchronized with the release; QA must validate documented workflows, links, PDF rendering and version consistency. Missing mandatory manuals or failed documentation checks block release. Evaluate reusable documentation generators such as MkDocs before developing custom tooling.
+
+## Installation and deployment guide — mandatory
+
+**Installation & Deployment Guide:** every product must ship a separate, versioned installation guide in HTML and PDF, in English (additional languages optional), included in the documentation OCI image. Cover supported and tested hypervisors, operating systems, CPU architectures, minimum/recommended hardware, prerequisites, registry access, prebuilt image retrieval, Docker Compose and Kubernetes where applicable, external configuration files, plugin configuration, secrets, DNS, ports, firewall, TLS, initial setup, health checks, troubleshooting, upgrade, rollback, backup, restore and uninstall. Provide copyable commands and expected results, distinguish tested from planned environments, and validate fresh installation on supported platforms. Never invent commands or results. Missing mandatory installation documentation or failed acceptance checks block release.
+
+## Installation guide and server/client requirements — mandatory
+
+**Installation Guide & System Requirements:** every product release must include a standalone, versioned installation guide in HTML and PDF, in English (additional languages optional), packaged with the documentation OCI image. Publish separate server-side and client-side requirements tables with minimum and recommended CPU, RAM, storage, architecture, supported OS/version, virtualization, container runtime, browser/version, network bandwidth, DNS, ports, TLS, firewall, permissions, dependencies and GPU/VRAM where applicable. Distinguish mandatory and optional requirements, tested compatibility and estimates. Include prerequisites, preflight checks, exact copyable installation steps, external configuration and secrets, plugin setup, verification, troubleshooting, upgrades, rollback and uninstall. QA must validate installation on clean supported environments and record actual results; missing mandatory documentation or validation blocks release.
+
+## Documentation language selection — mandatory
+At project intake, ask the operator: **Which additional language would you like to use for your product documentation?** English is the default; the operator selects the additional language (or explicitly opts for English only). Record locale(s) in project requirements. Apply the choice to user, installation, administration and developer manuals in HTML and PDF. Ask separately which UI locales are required. Italian is an example, not a mandatory second language. This rule supersedes earlier fixed English/Italian requirements; the Factory's own English and Italian guides remain available.
+
+## Human-like technical writing and decision rationale — mandatory
+
+Apply [the documentation standard](../standards/documentation.md) to all Factory and managed-project deliverables. Write fluent, natural, technically rigorous prose in every approved language. Explain why significant architecture and technology choices were made, alternatives, trade-offs and supporting evidence through ADRs. Use examples and coherent explanations rather than excessive lists or boilerplate. Technical Writer, Reviewer and QA verify clarity, accuracy and rationale before acceptance. Do not misrepresent authorship or claim unverified results.
