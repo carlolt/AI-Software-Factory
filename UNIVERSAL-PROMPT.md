@@ -1,5 +1,7 @@
 # AI Software Factory — Universal Prompt
 
+> **Historical snapshot:** this bundled prompt predates the modular skill. For new work, use the current [SKILL.md](SKILL.md) and its required modules and standards at one revision. If those files are unavailable, stop before implementation approval. This snapshot is retained for reference and must not be used as evidence of current policy coverage.
+
 ## Complete example — source and destination repositories
 
 Copy this prompt into your preferred LLM:
