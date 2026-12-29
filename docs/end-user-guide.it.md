@@ -1,5 +1,25 @@
 # AI Software Factory — Guida utente in italiano
 
+## Introduzione — La rivoluzione industriale del software
+
+La rivoluzione industriale ha trasformato profondamente il modo in cui l'uomo produce beni, passando dalle attività artigianali alle fabbriche e, successivamente, a sistemi produttivi automatizzati e robotizzati.
+
+Oggi, l'intelligenza artificiale apre la strada a una trasformazione analoga nel mondo del software.
+
+L'idea alla base di **AI Software Factory** nasce dall'incontro tra queste due rivoluzioni: applicare al processo di sviluppo software i principi dell'automazione industriale, utilizzando l'intelligenza artificiale come motore della produzione.
+
+Immaginiamo una fabbrica digitale nella quale agenti intelligenti specializzati collaborano, assumendo ruoli differenti: analisi dei requisiti, progettazione architetturale, sviluppo, collaudo, sicurezza, documentazione e manutenzione.
+
+Non più semplicemente un'intelligenza artificiale che assiste il programmatore nella scrittura del codice, ma un'intera organizzazione produttiva digitale, orchestrata, coordinata e progressivamente automatizzata.
+
+L'essere umano mantiene la responsabilità della visione, delle decisioni strategiche e della supervisione, mentre gli agenti AI contribuiscono alla realizzazione del prodotto.
+
+L'obiettivo non è soltanto produrre software più velocemente, ma ripensare radicalmente il modo in cui il software viene concepito, costruito e fatto evolvere.
+
+**Se la prima rivoluzione industriale ha automatizzato la produzione dei beni materiali, AI Software Factory vuole contribuire all'industrializzazione intelligente della produzione del software.**
+
+Questa è la visione del progetto. Oggi la Factory offre una metodologia documentata sotto supervisione umana; la piattaforma di produzione multi-agente autonoma è prevista dalla roadmap.
+
 ## Avvio rapido — anche da una foto
 
 Copia queste tre righe oppure fotografale con lo smartphone e invia la foto a un assistente AI compatibile con immagini. L'assistente deve poter leggere il link e i riferimenti autorizzati; se non può, chiedere i file. Le istruzioni complete restano nella skill.
