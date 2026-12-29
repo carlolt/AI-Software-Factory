@@ -1,5 +1,27 @@
 # AI Software Factory — Agentic AI for Software Engineering
 
+## Introduction — The industrial revolution of software
+
+The Industrial Revolution transformed the way people produce goods, moving from artisanal production to factories and, eventually, to automated and robotic production systems.
+
+Today, artificial intelligence opens the door to a similar transformation in software engineering.
+
+The idea behind **AI Software Factory** brings these two revolutions together: applying the principles of industrial automation to software development, with artificial intelligence as the driving force behind production.
+
+Imagine a digital factory where specialized intelligent agents collaborate in distinct roles: requirements analysis, architecture, development, testing, security, documentation and maintenance.
+
+Rather than simply using AI to help programmers write code, the vision is to build an entire digital production organization that is orchestrated, coordinated and progressively automated.
+
+Humans retain responsibility for the vision, strategic decisions and oversight, while AI agents contribute to building the product.
+
+The goal is not merely to produce software faster, but to fundamentally rethink how software is conceived, built and evolved.
+
+**If the first Industrial Revolution mechanized the production of physical goods, AI Software Factory aims to help bring intelligent industrialization to software production.**
+
+This is the project's vision. Today, the Factory provides a documented, human-governed methodology; the autonomous multi-agent production platform is planned.
+
+[Introduzione in italiano](docs/end-user-guide.it.md#introduzione--la-rivoluzione-industriale-del-software)
+
 **[Automation catalog and dashboard](AUTOMATIONS.md)** — operator-selected automation templates, configurable defaults, approval gates and mandatory GUI/API visibility of execution results for applicable products.
 
 **[Automation by Design](AUTOMATIONS.md):** recommend predefined workflows and support operator-requested LLM-generated automations, with configuration, validation and explicit activation approval.
